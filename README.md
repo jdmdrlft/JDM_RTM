@@ -1,6 +1,6 @@
 # JDM - RTM
 
-Outfit, name and vehicle editor, fast run unlock, custom K/D and LS Car Meet / Arena War level 1000 for **GTA V Online 1.57 on PS4**, run from your PC.
+Outfit, tattoo, name and vehicle editor, fast run unlock, custom K/D and LS Car Meet / Arena War level 1000 for **GTA V Online 1.57 on PS4**, run from your PC.
 
 Made by **jdm_drlft**. Version **1.8.42**.
 
